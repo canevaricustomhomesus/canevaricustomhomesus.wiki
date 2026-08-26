@@ -1,6 +1,6 @@
 > _**Choosing the right interior designer in Costa Mesa requires defining your design goals, reviewing portfolios, checking relevant experience, understanding the designer’s services and process, comparing contracts, and evaluating communication. For commercial projects, industry experience is especially valuable for creating spaces that support branding, customer experience, and functionality.**_
 
-![alt](https://www.dropbox.com/paper/ep/redirect/image?url=https%3A%2F%2Fpaper-attachments.dropboxusercontent.com%2Fs_E73B5EF5C4EB7EFC90F6FAD2A46449F9362376CC09E482E3E0A4C0B414AEC1A4_1787726861252_imgi_2_11062b_5e94eb7bacf74bb49e4349b4688f0ee6mv2.jpg&hmac=m%2FDBQ5Y0LA4urI2DnZCVN5B6lscWlwJ7kFGYHviQnXA%3D)
+![alt](https://lh3.googleusercontent.com/sitesv/AG8ngQWLNjycIAKTBcv9SAxWBZPVExIhAQBLxJKNalppYsEvlpQKX7CtSrHse-ZEPWlnUQDARocJfhe_MW5kjTlOtKenZNwPrhQBEBZacwpWV22uGaAY63Bi0Sfl-Ld48DEN-mKTTUWznCy_l9uLZJfLGSCW-aSlJx0ocGMwK8uY8LHZ_R4YL6p1cstnIV8Nq8qCDfK1i3BVvz47gdyT2vM2z1veCylO2gwQnWLMbkhb0Kw=w1280)
 
 Picking the pro for your home or your business can change everything in the end. A skilled _**[Interior Designer Costa Mesa](https://www.canevaricustomhomes.com/interior-designers-costa-mesa-ca)**_ can turn a room into a space that shows off who you are and how you live. Since there are so many different styles, services and prices out there, you really need to look at your options before you pick one. _**Call Now-7144218130**_ to discuss your design goals with an experienced professional.
 
@@ -34,7 +34,7 @@ A designer might be amazing at their job. If they are hard to talk to, they migh
 
 Finding the designer takes more than just picking the prettiest pictures. You should think about their experience, what they offer, how they talk to you, the price and if you get along. The right person can help turn your ideas into a space that looks great and feels good to be in.
 
-![alt](https://www.dropbox.com/paper/ep/redirect/image?url=https%3A%2F%2Fpaper-attachments.dropboxusercontent.com%2Fs_E73B5EF5C4EB7EFC90F6FAD2A46449F9362376CC09E482E3E0A4C0B414AEC1A4_1787727009171_imgi_3_921f02_29d4f8ba7b284cbb9cd64269b2c4ffd1mv2.jpg&hmac=ysOjSvZGoInd9m3KIqTbeAnmDcGih%2FDTU9gNMjoXUU4%3D)
+![alt](https://lh3.googleusercontent.com/sitesv/AG8ngQVK5N1LJPECmHET_TnXEKsuMhuSnNFWKjzQMtFTiWlpOggoe53n2Nn0bUzbaQ-umVGsUYiy8XeYNNAY0l4uHURNK8GxGAUAtO804XyiSHZu6xovheXhpM2VibGPIX-ETzRRYrIMB2jqlrXkR-JFDWs-MNNvwB5Xk7w0-smdSo3dptJ70oO95XYbbkqVLN8YpZZzDbIaOYFGyn3gShg_-4YIRhHfb0Bv60oTwPNU3O4=w1280)
 
 **Call to Action**
 
