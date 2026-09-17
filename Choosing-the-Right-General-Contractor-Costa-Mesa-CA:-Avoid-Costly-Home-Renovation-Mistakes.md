@@ -1,4 +1,4 @@
-_**> Choosing the right general contractor Costa Mesa CA is crucial for a smooth, successful renovation. Prioritize experience, transparency, and local expertise when hiring your next home improvement contractor Costa Mesa.**_
+_**>Choosing the right general contractor Costa Mesa CA is crucial for a smooth, successful renovation. Prioritize experience, transparency, and local expertise when hiring your next home improvement contractor Costa Mesa.**_
 
 ![alt](https://static.wixstatic.com/media/28b0ae19f137491787303790a4bd3284.jpg/v1/fill/w_1351,h_939,al_b,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/28b0ae19f137491787303790a4bd3284.jpg)
 
